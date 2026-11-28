@@ -266,7 +266,7 @@
                 "open_issues": 5,
                 "owner": "ldp4j",
                 "repo": "ldp4j",
-                "stars": 46,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:05.604Z"
@@ -600,7 +600,7 @@
             "open_issues": 54,
             "owner": "RDFLib",
             "repo": "pySHACL",
-            "stars": 376,
+            "stars": 377,
             "topics": [
               "constraints",
               "owl",
@@ -870,7 +870,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:26:28.164Z",
+    "last_updated": "2026-11-28T20:16:32.102Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of various semantic web and linked data resources for heritage, humanities and art history practitioners.",
