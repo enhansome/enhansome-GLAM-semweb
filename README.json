@@ -597,7 +597,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-10-28T22:07:57Z",
-            "open_issues": 55,
+            "open_issues": 56,
             "owner": "RDFLib",
             "repo": "pySHACL",
             "stars": 377,
@@ -693,7 +693,7 @@
                     "open_issues": 137,
                     "owner": "dgarijo",
                     "repo": "Widoco",
-                    "stars": 408,
+                    "stars": 409,
                     "topics": [
                       "documentation",
                       "metadata",
@@ -870,7 +870,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:40:24.190Z",
+    "last_updated": "2026-12-01T02:31:01.678Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of various semantic web and linked data resources for heritage, humanities and art history practitioners.",
